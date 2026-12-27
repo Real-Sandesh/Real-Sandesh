@@ -8,7 +8,7 @@
 <p align="center">
   <i>Turning curiosity into code and ideas into things that actually work.</i>
 </p>
- 
+
 --- 
 
 ## 🧑‍💻 About Me
