@@ -69,7 +69,7 @@ I'm especially interested in **modern web development, UI design, JavaScript eco
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="42" height="42" alt="VS Code"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" width="42" height="42" alt="Figma"/>
 </p>
-
+ 
 ---
 
 ## 📈 Contribution Graph
