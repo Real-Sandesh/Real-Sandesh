@@ -34,7 +34,7 @@ I'm especially interested in **modern web development, UI design, JavaScript eco
 * 🧠 Strengthening my problem-solving and programming fundamentals
 * 🤝 Open to interesting projects and collaborations
 
----
+--- 
 
 ## 🛠️ Tech Stack
 
